@@ -36,13 +36,13 @@ Publish the website in the given URL.
 ### result = None
 
 ### if request.method == "POST":
-        ### r = float(request.POST['radius'])
-        ### h = float(request.POST['height'])
+### r = float(request.POST['radius'])
+### h = float(request.POST['height'])
 
-       ### result = 2 * 3.14 * r * h + 2 * 3.14 * r * r
+### result = 2 * 3.14 * r * h + 2 * 3.14 * r * r
 
- ### return render(request, 'mathapp/math.html',
-                  ### {'result': result})
+### return render(request, 'mathapp/math.html',
+### {'result': result})
 ### ```
 
 
