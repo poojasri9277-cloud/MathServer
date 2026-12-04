@@ -30,20 +30,20 @@ Create a HTML file to implement form based input and output.
 
 ### Step 6:
 Publish the website in the given URL.
-
+### '''
 ## PROGRAM :
-###def home(request):
-###result = None
+### def home(request):
+### result = None
 
-###if request.method == "POST":
-        ###r = float(request.POST['radius'])
-        ###h = float(request.POST['height'])
+### if request.method == "POST":
+        ### r = float(request.POST['radius'])
+        ### h = float(request.POST['height'])
 
-       ###result = 2 * 3.14 * r * h + 2 * 3.14 * r * r
+       ### result = 2 * 3.14 * r * h + 2 * 3.14 * r * r
 
  ### return render(request, 'mathapp/math.html',
-                  ###{'result': result})
-###```
+                  ### {'result': result})
+### ```
 
 
 ## SERVER SIDE PROCESSING:
