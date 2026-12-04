@@ -30,8 +30,9 @@ Create a HTML file to implement form based input and output.
 
 ### Step 6:
 Publish the website in the given URL.
-### '''
+
 ## PROGRAM :
+### '''
 ### def home(request):
 ### result = None
 
